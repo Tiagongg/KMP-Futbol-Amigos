@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668777084112",
+    "project_id": "futbol-amigos-2026",
+    "storage_bucket": "futbol-amigos-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668777084112:android:daf7bcc6ad6438df8b5ad5",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBwZ63SPBWs3g05ZKh_YwfuchMZuCug1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
